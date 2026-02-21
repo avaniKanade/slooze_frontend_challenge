@@ -1,4 +1,4 @@
-﻿# Slooze â€“ Commodities Management
+﻿# Slooze Commodities Management
 
 ## Run locally
 
